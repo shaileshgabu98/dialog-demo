@@ -1,1 +1,35 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  .cdk-overlay-container {
+    /* Default stacking */
+    .cdk-global-overlay-wrapper {
+      z-index: 1000;
+    }
+
+    /* 🔥 Active dialog (clicked/focused) */
+    .cdk-global-overlay-wrapper:has(.cdk-overlay-pane:focus-within) {
+      z-index: 2000 !important;
+    }
+  }
+}
+/* Dialog base */
+.cdk-global-overlay-wrapper {
+  z-index: 1000;
+}
+
+/* 🔥 Connected overlays ALWAYS on top */
+.cdk-overlay-connected-position-bounding-box {
+  z-index: 3000 !important;
+} /* Mat Select dropdown */
+.cdk-overlay-pane.mat-select-panel {
+  z-index: 3000 !important;
+}
+
+/* Autocomplete */
+.cdk-overlay-pane.mat-autocomplete-panel {
+  z-index: 3000 !important;
+}
+
+/* Tooltip */
+.cdk-overlay-pane.mat-tooltip-panel {
+  z-index: 4000 !important;
+}

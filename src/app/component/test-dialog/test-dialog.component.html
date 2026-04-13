@@ -1,0 +1,22 @@
+<div
+  cdkDrag
+  cdkDragBoundary=".cdk-overlay-container"
+  [cdkDragRootElement]="'.cdk-overlay-pane'"
+>
+  <div class="header" cdkDragHandle>Drag / Click Me</div>
+
+  <div class="body">
+    <button mat-raised-button>Test Button</button>
+
+    <br /><br />
+
+    <mat-form-field>
+      <mat-label>Select</mat-label>
+      <mat-select>
+        <mat-option *ngFor="let i of [1, 2, 3]" [value]="i">
+          Option {{ i }}
+        </mat-option>
+      </mat-select>
+    </mat-form-field>
+  </div>
+</div>
